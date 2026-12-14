@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="80" viewBox="0 0 840 80" preserveAspectRatio="none" role="img" aria-label="wave">
+  <title>wave</title>
+  <defs>
+    <style>
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+      .w1 { animation: drift 14s linear infinite; }
+      .w2 { animation: drift 10s linear infinite reverse; }
+      @media (prefers-reduced-motion: reduce) { .w1,.w2 { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="840" height="80" fill="transparent"/>
+  <g class="w1">
+    <path d="M-120 50 C -60 20, 0 20, 60 50 C 120 80, 180 80, 240 50 C 300 20, 360 20, 420 50 C 480 80, 540 80, 600 50 C 660 20, 720 20, 780 50 C 840 80, 900 80, 960 50 C 1020 20, 1080 20, 1140 50 L 1140 80 L -120 80 Z" fill="#3c3836" opacity="0.9"/>
+  </g>
+  <g class="w2">
+    <path d="M-120 58 C -60 38, 0 38, 60 58 C 120 78, 180 78, 240 58 C 300 38, 360 38, 420 58 C 480 78, 540 78, 600 58 C 660 38, 720 38, 780 58 C 840 78, 900 78, 960 58 C 1020 38, 1080 38, 1140 58" fill="none" stroke="#504945" stroke-width="2.5" opacity="0.9"/>
+  </g>
+</svg>
