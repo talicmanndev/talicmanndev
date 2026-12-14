@@ -60,15 +60,10 @@
 
 <br/>
 
-<<<<<<< Updated upstream
-<a href="https://t.me/compileandrun">
-  <img src="https://img.shields.io/badge/Telegram-1e2030?style=for-the-badge&logo=telegram&logoColor=8aadf4" alt="Telegram"/>
-=======
 <a href="https://t.me/realholica">
   <img alt="Telegram channel" src="assets/button2.svg" height="56">
->>>>>>> Stashed changes
 </a>
-&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://discord.gg/fBFyU2k4kC">
   <img alt="Discord server" src="assets/button3.svg" height="56">
 </a>
