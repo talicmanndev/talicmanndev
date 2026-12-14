@@ -48,8 +48,6 @@
 
 <br/>
 
-### `> ./banner`
-
 <picture>
   <img alt="Talicman terminal banner" src="assets/banner.svg" width="100%">
 </picture>
