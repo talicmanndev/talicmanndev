@@ -54,8 +54,6 @@
 
 <br/>
 
-### `> cat ./contacts.txt`
-
 <a href="https://t.me/compileandrun">
   <img src="https://img.shields.io/badge/Telegram-1e2030?style=for-the-badge&logo=telegram&logoColor=8aadf4" alt="Telegram"/>
 </a>
