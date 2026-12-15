@@ -60,10 +60,6 @@
 
 <br/>
 
-<a href="https://t.me/realholica">
-  <img alt="Telegram channel" src="assets/button2.svg" height="56">
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://discord.gg/fBFyU2k4kC">
   <img alt="Discord server" src="assets/button3.svg" height="56">
 </a>
